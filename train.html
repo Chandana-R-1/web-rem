@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Train Availability</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            padding: 30px;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            width: 300px;
+            border-radius: 8px;
+        }
+        button {
+            padding: 8px 15px;
+            background-color: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        p {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Check Train Availability</h2>
+
+    <label>From:</label><br>
+    <input type="text" id="from"><br><br>
+
+    <label>To:</label><br>
+    <input type="text" id="to"><br><br>
+
+    <label>Date:</label><br>
+    <input type="date" id="date"><br><br>
+
+    <button onclick="checkTrain()">Check</button>
+
+    <p id="result"></p>
+</div>
+
+<script>
+    function checkTrain() {
+        let from = document.getElementById("from").value;
+        let to = document.getElementById("to").value;
+
+        if (from === "Bangalore" && to === "Chennai") {
+            document.getElementById("result").innerHTML =
+                "Train Available ✅<br>Seats: 45";
+        } else {
+            document.getElementById("result").innerHTML =
+                "No Trains Available ❌";
+        }
+    }
+</script>
+
+</body>
+</html>
